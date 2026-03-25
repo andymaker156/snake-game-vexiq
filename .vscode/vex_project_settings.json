@@ -1,0 +1,19 @@
+{
+	"extension": {
+		"version": "0.8.2026020401",
+		"json": 2
+	},
+	"project": {
+		"name": "snake-game",
+		"description": "",
+		"creationDate": "3/24/2026, 10:01:37 PM",
+		"platform": "IQ2",
+		"language": "cpp",
+		"slot": 2,
+		"sdkVersion": "IQ2_20250520_15_00_00",
+		"cpp": {
+			"includePath": [],
+			"printf_float": false
+		}
+	}
+}
